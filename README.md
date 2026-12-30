@@ -37,6 +37,10 @@ error reporting. It does not force ECC support where none exists.
 Run in the completed case with the panels fitted and normal airflow.
 
 ```bash
+# nvidia
+sudo dnf install akmod-nvidia
+sudo dnf install xorg-x11-drv-nvidia-cuda
+
 sudo ./burnin.sh baseline
 # Supervised: verify sensor readings and cooler behavior first.
 sudo ./burnin.sh quick
