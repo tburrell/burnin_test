@@ -12,7 +12,7 @@ fi
 
 dnf install -y stress-ng stressapptest lm_sensors rasdaemon \
     smartmontools nvme-cli pciutils dmidecode numactl \
-    tmux htop util-linux
+    tmux htop btop util-linux
 
 # Best effort: these may be absent, built-in, or unsupported.
 modprobe k10temp || echo "Note: k10temp could not be loaded." >&2
